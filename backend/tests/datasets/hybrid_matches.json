@@ -1,0 +1,80 @@
+[
+  {
+    "id": "positive-visual-text-geo",
+    "label": "positive",
+    "lost": {"title": "Blue canvas backpack", "description": "Silver zipper and red keychain", "category": "Bags", "location": "North library", "latitude": 37.422, "longitude": -122.084, "occurred_at": "2026-12-01T10:00:00+00:00", "attributes": {"colors": ["blue"], "material": "canvas", "distinguishing_features": ["red keychain"]}},
+    "found": {"title": "Blue backpack", "description": "Canvas bag with silver zip and red keychain", "category": "Backpack", "location": "Library north entrance", "latitude": 37.4221, "longitude": -122.0841, "occurred_at": "2026-12-01T11:00:00+00:00", "attributes": {"colors": ["blue"], "material": "canvas", "distinguishing_features": ["red keychain"]}},
+    "lost_text_embedding": [1.0, 0.0],
+    "found_text_embedding": [0.99, 0.01],
+    "lost_visual_embedding": [1.0, 0.0],
+    "found_visual_embedding": [0.98, 0.02]
+  },
+  {
+    "id": "positive-without-image",
+    "label": "positive",
+    "lost": {"title": "Silver thermos", "description": "Steel bottle with a dented lid", "category": "Drinkware", "location": "Student center", "latitude": 40.7128, "longitude": -74.006, "occurred_at": "2026-12-02T09:00:00+00:00", "attributes": {"material": "steel", "shape": "thermos"}},
+    "found": {"title": "Steel water bottle", "description": "Silver thermos, dent near cap", "category": "Drinkware", "location": "Student center desk", "latitude": 40.7129, "longitude": -74.0061, "occurred_at": "2026-12-02T10:00:00+00:00", "attributes": {"material": "steel", "shape": "thermos"}},
+    "lost_text_embedding": [1.0, 0.0],
+    "found_text_embedding": [0.97, 0.03]
+  },
+  {
+    "id": "positive-semantic",
+    "label": "positive",
+    "lost": {"title": "Wireless headphones", "description": "Black over-ear set, initials J K inside band", "category": "Electronics", "location": "West gym", "latitude": 34.0522, "longitude": -118.2437, "occurred_at": "2026-12-03T17:00:00+00:00", "attributes": {"colors": ["black"], "distinguishing_features": ["J K"]}},
+    "found": {"title": "Headset", "description": "Dark headphones with JK written inside the headband", "category": "Electronics", "location": "West gym reception", "latitude": 34.0523, "longitude": -118.2438, "occurred_at": "2026-12-03T18:00:00+00:00", "attributes": {"colors": ["black"], "distinguishing_features": ["J K"]}},
+    "lost_text_embedding": [1.0, 0.0],
+    "found_text_embedding": [0.94, 0.06],
+    "lost_visual_embedding": [0.0, 1.0],
+    "found_visual_embedding": [0.0, 0.99]
+  },
+  {
+    "id": "negative-orthogonal",
+    "label": "negative",
+    "lost": {"title": "Blue canvas backpack", "description": "Silver zipper and red keychain", "category": "Bags", "location": "North library", "latitude": 37.422, "longitude": -122.084, "occurred_at": "2026-12-01T10:00:00+00:00"},
+    "found": {"title": "Ceramic coffee mug", "description": "White cup with a green handle", "category": "Kitchenware", "location": "Airport terminal", "latitude": 40.7128, "longitude": -74.006, "occurred_at": "2026-10-01T10:00:00+00:00"},
+    "lost_text_embedding": [1.0, 0.0],
+    "found_text_embedding": [0.0, 1.0],
+    "lost_visual_embedding": [1.0, 0.0],
+    "found_visual_embedding": [0.0, 1.0]
+  },
+  {
+    "id": "negative-category-location",
+    "label": "negative",
+    "lost": {"title": "Leather wallet", "description": "Brown bifold with an engraved star", "category": "Wallets", "location": "East station", "latitude": 40.7128, "longitude": -74.006, "occurred_at": "2026-12-01T10:00:00+00:00"},
+    "found": {"title": "Running shoes", "description": "White trainers, size nine", "category": "Footwear", "location": "City park", "latitude": 42.3601, "longitude": -71.0589, "occurred_at": "2026-11-01T10:00:00+00:00"},
+    "lost_text_embedding": [0.0, 1.0],
+    "found_text_embedding": [1.0, 0.0]
+  },
+  {
+    "id": "negative-attribute-conflict",
+    "label": "negative",
+    "lost": {"title": "Silver wristwatch", "description": "Round dial with leather strap", "category": "Accessories", "location": "Main hall", "latitude": 40.7128, "longitude": -74.006, "occurred_at": "2026-12-02T10:00:00+00:00", "attributes": {"brand": "Acme", "colors": ["silver"]}},
+    "found": {"title": "Silver wristwatch", "description": "Round dial with leather strap", "category": "Accessories", "location": "Main hall", "latitude": 40.7128, "longitude": -74.006, "occurred_at": "2026-12-02T10:00:00+00:00", "attributes": {"brand": "Other", "colors": ["gold"]}},
+    "lost_text_embedding": [0.2, 0.98],
+    "found_text_embedding": [0.2, 0.98],
+    "lost_visual_embedding": [1.0, 0.0],
+    "found_visual_embedding": [0.0, 1.0]
+  },
+  {
+    "id": "ambiguous-candidate-a",
+    "label": "ambiguous",
+    "group": "same-lost-report",
+    "lost": {"title": "Black umbrella", "description": "Wooden curved handle with brass tip", "category": "Umbrellas", "location": "Central station", "latitude": 40.7128, "longitude": -74.006, "occurred_at": "2026-12-04T08:00:00+00:00"},
+    "found": {"title": "Black umbrella", "description": "Curved wooden handle and brass tip", "category": "Umbrellas", "location": "Central station", "latitude": 40.7128, "longitude": -74.006, "occurred_at": "2026-12-04T08:30:00+00:00"},
+    "lost_text_embedding": [1.0, 0.0],
+    "found_text_embedding": [0.99, 0.01],
+    "lost_visual_embedding": [1.0, 0.0],
+    "found_visual_embedding": [0.99, 0.01]
+  },
+  {
+    "id": "ambiguous-candidate-b",
+    "label": "ambiguous",
+    "group": "same-lost-report",
+    "lost": {"title": "Black umbrella", "description": "Wooden curved handle with brass tip", "category": "Umbrellas", "location": "Central station", "latitude": 40.7128, "longitude": -74.006, "occurred_at": "2026-12-04T08:00:00+00:00"},
+    "found": {"title": "Black umbrella", "description": "Curved wooden handle and brass tip", "category": "Umbrellas", "location": "Central station", "latitude": 40.7128, "longitude": -74.006, "occurred_at": "2026-12-04T08:35:00+00:00"},
+    "lost_text_embedding": [1.0, 0.0],
+    "found_text_embedding": [0.98, 0.02],
+    "lost_visual_embedding": [1.0, 0.0],
+    "found_visual_embedding": [0.98, 0.02]
+  }
+]
