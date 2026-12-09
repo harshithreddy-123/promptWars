@@ -143,6 +143,17 @@ def client(monkeypatch):
     engine.dispose()
 
 
+def test_root_returns_api_status_and_discovery_links(client):
+    response = client.get("/")
+    assert response.status_code == 200
+    assert response.json() == {
+        "name": "Lost & Found Detective API",
+        "status": "ok",
+        "health": "/health",
+        "docs": "/docs",
+    }
+
+
 def report(kind, title, private_attributes=None):
     return {
         "type": kind,

@@ -484,6 +484,16 @@ def health():
     }
 
 
+@app.get("/")
+def root():
+    return {
+        "name": "Lost & Found Detective API",
+        "status": "ok",
+        "health": "/health",
+        "docs": "/docs",
+    }
+
+
 @app.get("/api/demo/status")
 def demo_status():
     return {
